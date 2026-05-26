@@ -1,0 +1,2 @@
+# openmythos
+sota llm architecture
